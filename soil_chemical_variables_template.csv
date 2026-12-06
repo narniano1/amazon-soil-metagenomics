@@ -1,0 +1,10 @@
+sample_id,type,pH,MO,CO,P,K,Ca,Mg,Al,H_Al,B,Cu,Fe,Mn,Zn,SB,T,t,V,m
+FLO_1,Forest,,,,,,,,,,,,,,,,,,,
+FLO_2,Forest,,,,,,,,,,,,,,,,,,,
+FLO_3,Forest,,,,,,,,,,,,,,,,,,,
+AFS_1,Agroforestry,,,,,,,,,,,,,,,,,,,
+AFS_2,Agroforestry,,,,,,,,,,,,,,,,,,,
+AFS_3,Agroforestry,,,,,,,,,,,,,,,,,,,
+PAS_1,Pasture,,,,,,,,,,,,,,,,,,,
+PAS_2,Pasture,,,,,,,,,,,,,,,,,,,
+PAS_3,Pasture,,,,,,,,,,,,,,,,,,,
